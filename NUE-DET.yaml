@@ -1,0 +1,8 @@
+train: E:\2\train_list.txt
+val: E:\2\val_list.txt
+
+
+nc: 4
+
+# Classes
+names: ['crazing','inclusion','patches','scratches']
